@@ -1,0 +1,2 @@
+**Stanford Center for Decoding the Universe**  
+[Homepage](https://datascience.stanford.edu/kipacsds-center-decoding-universe) | [Events](https://datascience.stanford.edu/events/center-decoding-universe) | [Forum](https://datascience.stanford.edu/events/center-decoding-universe/center-decoding-universe-quarterly-forum-0)
