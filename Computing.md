@@ -9,4 +9,4 @@ C4U currently owns 250TB on Oak. Please see the [OAK Group Usage Dashboard for C
 Please contact Ioana Ciuca to request access to C4U's Oak storage.
 
 ## Marlowe
-[Marlowe](https://docs.marlowe.stanford.edu/) is a new large, high-performance, GPU-based cluster that will enable Stanford researchers to build, analyze, and use large-scale models. The official documentation for Marlowe is [here](https://docs.marlowe.stanford.edu/). As of January 10, 2024, Marlowe is in testing mode and not yet available for general use. Information on how to gain access to Marlowe for C4U work will be posted here. In the meantime you can [https://mailchi.mp/stanford/gpu](Sign up for the Marlowe newsletter to be notified on new developments.)
+[Marlowe](https://docs.marlowe.stanford.edu/) is a new large, high-performance, GPU-based cluster that will enable Stanford researchers to build, analyze, and use large-scale models. The official documentation for Marlowe is [here](https://docs.marlowe.stanford.edu/). Access to Marlowe is currently provided to researchers through individual faculty-sponsored projects, as described [here](https://datascience.stanford.edu/marlowe/marlowe-access).
